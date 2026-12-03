@@ -1,2 +1,0 @@
-name,water,protein,fat,carbs,ash,thickness_cm,oven_C,initial_C,target_C,k_W_mK,density_kg_m3,cp_J_kgK,alpha_m2_s,time_to_target_min
-Chicken breast,74.0,23.0,2.0,0.0,1.0,5.0,175.0,4.0,74.0,0.5183933725530749,1059.9844376684962,3609.5135103999996,1.3549125945289207e-07,81.96856551463429
